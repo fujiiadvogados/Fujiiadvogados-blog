@@ -1,1 +1,7 @@
-node_modulesndistn.envn.env.*n!.env.examplen.outputn.wrangler
+node_modules
+dist
+.output
+.wrangler
+.env
+.env.*
+!.env.example
