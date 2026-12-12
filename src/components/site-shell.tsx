@@ -1,0 +1,82 @@
+import { Link } from "@tanstack/react-router";
+import type { ReactNode } from "react";
+import logo from "@/assets/fujii-horizontal.png.asset.json";
+import { areas, formatDate, getArea, type Article } from "@/lib/content";
+
+export function SiteHeader() {
+  return (
+    <header className="border-b border-border bg-background/95 backdrop-blur sticky top-0 z-20">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
+        <Link to="/" className="flex items-center gap-3 min-w-0">
+          <img src={logo.url} alt="Fujii Advocacia & Consultoria Jurídica" className="w-52 max-w-full md:w-80 h-auto" />
+        </Link>
+        <nav className="flex items-center gap-3 text-sm shrink-0">
+          <Link to="/" className="text-muted-foreground hover:text-foreground" activeProps={{ className: "text-foreground" }} activeOptions={{ exact: true }}>Início</Link>
+          <Link to="/biblioteca" className="text-muted-foreground hover:text-foreground" activeProps={{ className: "text-foreground" }}>Biblioteca</Link>
+        </nav>
+      </div>
+      <div className="border-t border-border">
+        <div className="mx-auto flex max-w-6xl gap-6 overflow-x-auto px-5 py-2.5 text-xs uppercase tracking-[0.18em]">
+          {areas.map((a) => (
+            <Link key={a.slug} to="/area/$slug" params={{ slug: a.slug }} className="shrink-0 text-muted-foreground hover:text-gold-deep" activeProps={{ className: "text-gold-deep" }}>
+              {a.short}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </header>
+  );
+}
+
+export function SiteFooter() {
+  return (
+    <footer className="mt-24 bg-ink text-primary-foreground">
+      <div className="gold-rule" />
+      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-3">
+        <div>
+          <p className="font-display text-3xl leading-tight text-gold-gradient">Fujii Advocacia &amp; Consultoria Jurídica</p>
+
+
+          <p className="mt-4 text-sm opacity-70">Domingos D. S. Fujii · Advogado</p>
+        </div>
+        <div className="text-sm opacity-80 space-y-1">
+          <p>WhatsApp: (65) 9 9234-8575</p>
+          <p>atendimento@fujiiadvogados.com.br</p>
+          <p>@fujiiadvogados</p>
+          <a className="block underline" href="https://www.fujiiadvogados.com.br">Site institucional Fujii ↗</a>
+          <Link className="block underline" to="/admin">Administração editorial</Link>
+        </div>
+        <p className="text-xs opacity-60 leading-relaxed">
+          Conteúdo de caráter informativo e acadêmico. Não substitui a consulta a um advogado para a análise do caso concreto.
+        </p>
+      </div>
+    </footer>
+  );
+}
+
+export function Page({ children }: { children: ReactNode }) {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <SiteHeader />
+      <main className="flex-1">{children}</main>
+      <SiteFooter />
+    </div>
+  );
+}
+
+export function ArticleCard({ article, large }: { article: Article; large?: boolean }) {
+  const area = getArea(article.area);
+  return (
+    <Link to="/artigo/$slug" params={{ slug: article.slug }} className="group block border-t border-border pt-5">
+      <div className="flex items-center gap-3">
+        <span className="eyebrow">{area?.name}</span>
+        <span className="text-xs text-muted-foreground">· {article.type}</span>
+      </div>
+      <h3 className={`mt-3 text-foreground group-hover:text-gold-deep transition-colors leading-tight ${large ? "text-4xl md:text-5xl" : "text-2xl"}`}>
+        {article.title}
+      </h3>
+      <p className="mt-3 text-muted-foreground">{article.excerpt}</p>
+      <p className="mt-4 text-xs text-muted-foreground">{formatDate(article.date)} · {article.readMinutes} min de leitura</p>
+    </Link>
+  );
+}
