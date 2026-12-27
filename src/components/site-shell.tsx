@@ -23,15 +23,15 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background/95 backdrop-blur sticky top-0 z-20">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 py-5">
         <Link to="/" aria-label={`${FIRM_NAME} — página inicial`} className="order-1 flex items-center gap-3 min-w-0">
-          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} decoding="async" className="block h-14 w-auto max-w-[70vw] shrink-0 object-contain [filter:brightness(1.18)_contrast(1.12)_drop-shadow(0_0_12px_rgba(201,162,75,0.35))] md:h-[4.5rem]" />
+          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} decoding="async" className="block h-14 w-auto max-w-[70vw] shrink-0 object-contain [filter:drop-shadow(0_0_12px_rgba(168,123,60,0.35))] md:h-[4.5rem]" />
         </Link>
         {/* WhatsApp e Chat no topo, lado a lado e sempre visíveis (sem flutuante inferior) */}
         <div className="order-3 flex w-full items-center justify-center gap-2 sm:order-2 sm:w-auto">
-          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp +55 (65) 99234-8575 (abre em nova aba)" title="WhatsApp (65) 99234-8575" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#c9a24b]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#dbb45e] transition-colors hover:bg-[#c9a24b]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#c9a24b]">
+          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp +55 (65) 99234-8575 (abre em nova aba)" title="WhatsApp (65) 99234-8575" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a87b3c]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#b98a45] transition-colors hover:bg-[#a87b3c]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a87b3c]">
             <WhatsappIcon className="h-5 w-5 shrink-0" />
             WhatsApp
           </a>
-          <a href={CHAT_LINK} aria-label="Abrir chat de atendimento do site" title="Chat do site" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#c9a24b]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#dbb45e] transition-colors hover:bg-[#c9a24b]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#c9a24b]">
+          <a href={CHAT_LINK} aria-label="Abrir chat de atendimento do site" title="Chat do site" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a87b3c]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#b98a45] transition-colors hover:bg-[#a87b3c]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a87b3c]">
             <MessageCircle className="h-5 w-5 shrink-0" aria-hidden="true" />
             Chat
           </a>
@@ -56,11 +56,11 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 border-t border-[#c9a24b]/30 bg-[#07090d] text-[#f5efe3]">
+    <footer className="mt-24 border-t border-[#a87b3c]/30 bg-[#07090d] text-[#f5efe3]">
       <div className="gold-rule" />
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-3">
         <div>
-          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} loading="lazy" decoding="async" className="block h-auto w-full max-w-[22rem] object-contain [filter:brightness(1.18)_contrast(1.12)_drop-shadow(0_0_14px_rgba(201,162,75,0.35))]" />
+          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} loading="lazy" decoding="async" className="block h-auto w-full max-w-[22rem] object-contain [filter:drop-shadow(0_0_14px_rgba(168,123,60,0.35))]" />
 
 
           <p className="mt-4 text-sm opacity-70"><span className="inline-flex flex-wrap items-baseline gap-x-2"><span className="whitespace-nowrap">Dr. Domingos D. S. Fujii</span><span className="whitespace-nowrap">- Advogado -</span><span className="whitespace-nowrap">OAB/MT n.° 38237/O</span></span></p>
