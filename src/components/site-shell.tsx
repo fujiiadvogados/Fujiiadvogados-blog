@@ -10,7 +10,7 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background/95 backdrop-blur sticky top-0 z-20">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
         <Link to="/" aria-label={`${FIRM_NAME} — página inicial`} className="flex items-center gap-3 min-w-0">
-          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} decoding="async" className="block h-12 w-auto max-w-[70vw] shrink-0 object-contain md:h-16" />
+          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} decoding="async" className="block h-14 w-auto max-w-[70vw] shrink-0 object-contain [filter:brightness(1.18)_contrast(1.12)_drop-shadow(0_0_12px_rgba(201,162,75,0.35))] md:h-[4.5rem]" />
         </Link>
         <nav className="flex items-center gap-3 text-sm shrink-0">
           <Link to="/" className="text-muted-foreground hover:text-foreground" activeProps={{ className: "text-foreground" }} activeOptions={{ exact: true }}>Início</Link>
@@ -32,17 +32,17 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 bg-ink text-primary-foreground">
+    <footer className="mt-24 border-t border-[#c9a24b]/30 bg-[#07090d] text-[#f5efe3]">
       <div className="gold-rule" />
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-3">
         <div>
-          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} loading="lazy" decoding="async" className="block h-auto w-full max-w-[20rem] object-contain" />
+          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} loading="lazy" decoding="async" className="block h-auto w-full max-w-[22rem] object-contain [filter:brightness(1.18)_contrast(1.12)_drop-shadow(0_0_14px_rgba(201,162,75,0.35))]" />
 
 
-          <p className="mt-4 text-sm opacity-70">Domingos D. S. Fujii · Advogado · OAB/MT nº 38237/O</p>
+          <p className="mt-4 text-sm opacity-70">Dr. Domingos D. S. Fujii - Advogado - OAB/MT n.° 38237/O</p>
         </div>
         <div className="text-sm opacity-80 space-y-1">
-          <p>WhatsApp: (65) 9 9234-8575</p>
+          <a className="mb-3 inline-flex min-h-11 items-center rounded-full bg-[#c9a24b] px-5 font-semibold text-[#14100a]" href="https://wa.me/5565992348575" target="_blank" rel="noopener noreferrer">Agendar no WhatsApp</a><p>WhatsApp: (65) 9 9234-8575</p>
           <p>atendimento@fujiiadvogados.com.br</p>
           <p>@fujiiadvogados</p>
           <a className="block underline" href="https://www.fujiiadvogados.com.br">Site institucional Fujii ↗</a>
