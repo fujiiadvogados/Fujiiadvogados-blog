@@ -27,12 +27,12 @@ export function SiteHeader() {
         </Link>
         {/* WhatsApp e Chat no topo, lado a lado e sempre visíveis (sem flutuante inferior) */}
         <div className="order-3 flex w-full items-center justify-center gap-2 sm:order-2 sm:w-auto">
-          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp +55 (65) 99234-8575 (abre em nova aba)" title="WhatsApp (65) 99234-8575" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a87b3c]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#b98a45] transition-colors hover:bg-[#a87b3c]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a87b3c]">
+          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp +55 (65) 99234-8575 (abre em nova aba)" title="WhatsApp (65) 99234-8575" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a87b3c]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#a87b3c]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a87b3c]">
             <WhatsappIcon className="h-5 w-5 shrink-0 text-[#25D366] [filter:drop-shadow(0_0_1px_rgba(0,0,0,0.7))]" />
             WhatsApp
           </a>
-          <a href={CHAT_LINK} aria-label="Abrir chat de atendimento do site" title="Chat do site" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a87b3c]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#b98a45] transition-colors hover:bg-[#a87b3c]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a87b3c]">
-            <MessageCircle className="h-5 w-5 shrink-0 text-[#b98a45]" aria-hidden="true" />
+          <a href={CHAT_LINK} aria-label="Abrir chat de atendimento do site" title="Chat do site" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a87b3c]/60 bg-[#07090d] px-4 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#a87b3c]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a87b3c]">
+            <MessageCircle className="h-5 w-5 shrink-0 text-white" aria-hidden="true" />
             Chat
           </a>
         </div>
@@ -66,7 +66,7 @@ export function SiteFooter() {
           <p className="mt-4 text-sm opacity-70"><span className="inline-flex flex-wrap items-baseline gap-x-2"><span className="whitespace-nowrap">Dr. Domingos D. S. Fujii</span><span className="whitespace-nowrap">- Advogado -</span><span className="whitespace-nowrap">OAB/MT n.° 38237/O</span></span></p>
         </div>
         <div className="text-sm opacity-80 space-y-1">
-          <p>WhatsApp: (65) 9 9234-8575</p>
+          <p className="text-white">WhatsApp: (65) 9 9234-8575</p>
           <p>atendimento@fujiiadvogados.com.br</p>
           <p>@fujiiadvogados</p>
           <a className="block underline" href="https://www.fujiiadvogados.com.br">Site institucional Fujii ↗</a>
