@@ -39,7 +39,7 @@ export function SiteFooter() {
           <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} loading="lazy" decoding="async" className="block h-auto w-full max-w-[22rem] object-contain [filter:brightness(1.18)_contrast(1.12)_drop-shadow(0_0_14px_rgba(201,162,75,0.35))]" />
 
 
-          <p className="mt-4 text-sm opacity-70">Dr. Domingos D. S. Fujii - Advogado - OAB/MT n.° 38237/O</p>
+          <p className="mt-4 text-sm opacity-70"><span className="inline-flex flex-wrap items-baseline gap-x-2"><span className="whitespace-nowrap">Dr. Domingos D. S. Fujii</span><span className="whitespace-nowrap">- Advogado -</span><span className="whitespace-nowrap">OAB/MT n.° 38237/O</span></span></p>
         </div>
         <div className="text-sm opacity-80 space-y-1">
           <a className="mb-3 inline-flex min-h-11 items-center rounded-full bg-[#c9a24b] px-5 font-semibold text-[#14100a]" href="https://wa.me/5565992348575" target="_blank" rel="noopener noreferrer">Agendar no WhatsApp</a><p>WhatsApp: (65) 9 9234-8575</p>
