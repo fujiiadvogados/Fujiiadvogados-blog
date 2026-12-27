@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import logo from "@/assets/fujii-horizontal.png.asset.json";
 import { areas, formatDate, getArea, type Article } from "@/lib/content";
 
 export function SiteHeader() {
@@ -8,7 +7,7 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background/95 backdrop-blur sticky top-0 z-20">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
         <Link to="/" className="flex items-center gap-3 min-w-0">
-          <img src={logo.url} alt="Fujii Advocacia & Consultoria Jurídica" className="w-52 max-w-full md:w-80 h-auto" />
+          <span className="font-display text-lg leading-tight tracking-[0.08em] text-foreground uppercase md:text-2xl">FUJII ADVOCACIA <span className="text-gold-deep">&amp;</span> CONSULTORIA JURÍDICA</span>
         </Link>
         <nav className="flex items-center gap-3 text-sm shrink-0">
           <Link to="/" className="text-muted-foreground hover:text-foreground" activeProps={{ className: "text-foreground" }} activeOptions={{ exact: true }}>Início</Link>
@@ -37,7 +36,7 @@ export function SiteFooter() {
           <p className="font-display text-3xl leading-tight text-gold-gradient">Fujii Advocacia &amp; Consultoria Jurídica</p>
 
 
-          <p className="mt-4 text-sm opacity-70">Domingos D. S. Fujii · Advogado</p>
+          <p className="mt-4 text-sm opacity-70">Domingos D. S. Fujii · Advogado · OAB/MT nº 38237/O</p>
         </div>
         <div className="text-sm opacity-80 space-y-1">
           <p>WhatsApp: (65) 9 9234-8575</p>
