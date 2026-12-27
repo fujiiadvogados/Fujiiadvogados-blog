@@ -1,13 +1,16 @@
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { areas, formatDate, getArea, type Article } from "@/lib/content";
+import logoReverse from "@/assets/brand-logo-reverse.svg";
+
+const FIRM_NAME = "FUJII ADVOCACIA & CONSULTORIA JURÍDICA";
 
 export function SiteHeader() {
   return (
     <header className="border-b border-border bg-background/95 backdrop-blur sticky top-0 z-20">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
-        <Link to="/" className="flex items-center gap-3 min-w-0">
-          <span className="font-display text-lg leading-tight tracking-[0.08em] text-foreground uppercase md:text-2xl">FUJII ADVOCACIA <span className="text-gold-deep">&amp;</span> CONSULTORIA JURÍDICA</span>
+        <Link to="/" aria-label={`${FIRM_NAME} — página inicial`} className="flex items-center gap-3 min-w-0">
+          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} decoding="async" className="block h-12 w-auto max-w-[70vw] shrink-0 object-contain md:h-16" />
         </Link>
         <nav className="flex items-center gap-3 text-sm shrink-0">
           <Link to="/" className="text-muted-foreground hover:text-foreground" activeProps={{ className: "text-foreground" }} activeOptions={{ exact: true }}>Início</Link>
@@ -33,7 +36,7 @@ export function SiteFooter() {
       <div className="gold-rule" />
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-3">
         <div>
-          <p className="font-display text-3xl leading-tight text-gold-gradient">Fujii Advocacia &amp; Consultoria Jurídica</p>
+          <img src={logoReverse} alt={FIRM_NAME} width={1335} height={321} loading="lazy" decoding="async" className="block h-auto w-full max-w-[20rem] object-contain" />
 
 
           <p className="mt-4 text-sm opacity-70">Domingos D. S. Fujii · Advogado · OAB/MT nº 38237/O</p>
